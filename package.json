@@ -1,7 +1,7 @@
 {
   "name": "vikaru-baileys",
   "type": "module",
-  "version": "3.1.2",
+  "version": "3.1.3",
   "description": "A WebSockets library for interacting with WhatsApp Web",
   "keywords": [
     "vikaru",
